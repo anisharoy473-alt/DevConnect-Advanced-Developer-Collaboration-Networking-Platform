@@ -1,0 +1,12 @@
+/vendor/
+/.env
+/storage/logs/*.log
+/uploads/profiles/*
+/uploads/projects/*
+/uploads/attachments/*
+!/uploads/profiles/.gitkeep
+!/uploads/projects/.gitkeep
+!/uploads/attachments/.gitkeep
+!/storage/logs/.gitkeep
+.DS_Store
+Thumbs.db

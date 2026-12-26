@@ -1,0 +1,19 @@
+{
+    "name": "devconnect/platform",
+    "description": "DevConnect - Advanced PHP Full-Stack Developer Collaboration & Networking Platform",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "^7.0"
+    },
+    "autoload": {
+        "classmap": [
+            "classes/"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
